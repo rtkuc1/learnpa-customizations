@@ -1,0 +1,24 @@
+<%namespace name='static' file='../static_content.html'/>
+<%page expression_filter="h"/>
+<%! from django.utils.translation import gettext as _ %>
+<%inherit file="../main.html" />
+<%block name="pagetitle">${_("Privacy Policy")}</%block>
+<main id="main" aria-label="Content" tabindex="-1">
+    <section class="container about">
+        <h1>
+            <%block name="pageheader">${page_header or _("Privacy Policy")}</%block>
+        </h1>
+        <div style="max-width: 700px; margin: 0 auto; line-height: 1.6;">
+            <p style="margin-bottom: 16px;">
+                We value your privacy. Any personal information collected through LEARNPA (such as your name and email) is used solely to provide our educational services and improve your experience.
+            </p>
+            <p style="font-style: italic; color: #888;">
+                This is placeholder text — replace with an actual privacy policy before any real-world use.
+            </p>
+        </div>
+        <div class="graphic-img">
+            <img src="${static.url('images/privacy.svg')}" alt="Runs on Tutor" />
+            <img class="dark" src="${static.url('images/privacy-dark.svg')}" alt="Runs on Tutor" />
+        </div>
+    </section>
+</main>

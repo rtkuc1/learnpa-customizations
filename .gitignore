@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node/Python
+node_modules/
+__pycache__/
+*.pyc
+
+# Tutor/Docker
+env/
+.tutor/
+
+# Secrets (don't commit passwords/keys)
+*.secret
+.env

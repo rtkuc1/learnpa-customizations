@@ -1,0 +1,29 @@
+<%namespace name='static' file='../static_content.html'/>
+<%page expression_filter="h"/>
+<%! from django.utils.translation import gettext as _ %>
+<%inherit file="../main.html" />
+<%block name="pagetitle">${_("About")}</%block>
+<main id="main" aria-label="Content" tabindex="-1">
+    <section class="container about">
+        <h1>
+            <%block name="pageheader">${page_header or _("About")}</%block>
+        </h1>
+        <div style="max-width: 700px; margin: 0 auto; line-height: 1.6;">
+            <h2 style="color: #cd853f; margin-bottom: 16px;">Welcome to LEARNPA</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 16px;">
+                <strong>Learning as One.</strong> We're building a platform dedicated to making quality education accessible to everyone.
+            </p>
+            <p style="margin-bottom: 16px;">
+                Our mission is to connect learners with courses that help them grow, upskill, and achieve their goals — all in one place.
+            </p>
+            <p>
+                Whether you're here to explore a new subject, build a career skill, or simply learn something new, LEARNPA is designed to support your journey every step of the way.
+            </p>
+        </div>
+        <!-- NEW IN INDIGO: add graphic image -->
+        <div class="graphic-img">
+            <img src="${static.url('images/about.svg')}" alt="Runs on Tutor" />
+            <img class="dark" src="${static.url('images/about-dark.svg')}" alt="Runs on Tutor" />
+        </div>
+    </section>
+</main>

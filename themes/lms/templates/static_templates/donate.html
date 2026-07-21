@@ -1,0 +1,25 @@
+<%namespace name='static' file='../static_content.html'/>
+<%page expression_filter="h"/>
+<%! from django.utils.translation import gettext as _ %>
+<%inherit file="../main.html" />
+<%block name="pagetitle">${_("Donate")}</%block>
+<main id="main" aria-label="Content" tabindex="-1">
+    <section class="container about">
+        <h1>
+            <%block name="pageheader">${page_header or _("Donate")}</%block>
+        </h1>
+        <div style="max-width: 700px; margin: 0 auto; line-height: 1.6;">
+            <h2 style="color: #cd853f; margin-bottom: 16px;">Support Our Mission</h2>
+            <p style="margin-bottom: 16px;">
+                LEARNPA is committed to providing accessible education for all. Your support helps us maintain and improve our platform, develop new courses, and reach more learners.
+            </p>
+            <p>
+                If you'd like to support our work, please reach out to us directly at support@learnpa.com to learn about donation options.
+            </p>
+        </div>
+        <div class="graphic-img">
+            <img src="${static.url('images/donate.svg')}" alt="Runs on Tutor" />
+            <img class="dark" src="${static.url('images/donate-dark.svg')}" alt="Runs on Tutor" />
+        </div>
+    </section>
+</main>
