@@ -1,0 +1,31 @@
+<%namespace name='static' file='../static_content.html'/>
+<%page expression_filter="h"/>
+<%! from django.utils.translation import gettext as _ %>
+<%inherit file="../main.html" />
+<%block name="pagetitle">${_("Help")}</%block>
+<main id="main" aria-label="Content" tabindex="-1">
+    <section class="container about">
+        <h1>
+            <%block name="pageheader">${page_header or _("Help")}</%block>
+        </h1>
+        <div style="max-width: 700px; margin: 0 auto; line-height: 1.6;">
+            <h2 style="color: #cd853f; margin-bottom: 16px;">Need Assistance?</h2>
+            <p style="margin-bottom: 16px;">
+                <strong>How do I enroll in a course?</strong><br/>
+                Browse our course catalog, click on a course, and select "Enroll."
+            </p>
+            <p style="margin-bottom: 16px;">
+                <strong>I forgot my password. What do I do?</strong><br/>
+                Click "Forgot Password" on the login page to reset it via email.
+            </p>
+            <p>
+                <strong>Who can I contact for more help?</strong><br/>
+                Visit our Contact Us page for support options.
+            </p>
+        </div>
+        <div class="graphic-img">
+            <img src="${static.url('images/help.svg')}" alt="Runs on Tutor" />
+            <img class="dark" src="${static.url('images/help-dark.svg')}" alt="Runs on Tutor" />
+        </div>
+    </section>
+</main>

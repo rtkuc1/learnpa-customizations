@@ -1,0 +1,78 @@
+CMS_HOST: studio.local.openedx.io
+CMS_OAUTH2_SECRET: 9tYlyQRtwDLbt9lbFTsUHZFT
+CONTACT_EMAIL: contact@local.openedx.io
+ENABLE_HTTPS: false
+ID: KBrzseQJ9o27MvRmVveP1Sy9
+INDIGO_FOOTER_NAV_LINKS: []
+INDIGO_PRIMARY_COLOR: '#fd7e14'
+JWT_RSA_PRIVATE_KEY: '-----BEGIN RSA PRIVATE KEY-----
+
+  MIIEpQIBAAKCAQEAlIok4VZj1CelIdRM9PRaLGYhPjSCAFIJQV+9FrNyF6CZCYqp
+
+  osGp6I1ROmtuOnsoON4+T1VOOu/D6U92+C6YK2HhJ+ubtUV7oeG0Y8DlCc3TQsAk
+
+  3x/HrXflqQdm1v6jYe0I5nu7d5OGqitXZa4AYP5j5tiK6Kt9/80MzSwNFLU74M7R
+
+  Mcm1QcTvezfIaxJvJW9T70CC6iFNbmn4Dah2/nfZxEddI/jj+SFOYWxZryXpTVuk
+
+  7S/SRKk/kQvumL9DWyFD+VSpIMokZ2A3+8kTl31GNYHD+8O7oxPNRbuae+6o10TD
+
+  KHrfdkExeOXA5xpisOMrj5MH6H5uRgcNzdhCyQIDAQABAoIBABFw67tWaKVeEaqD
+
+  DOrhkCmmGkwoCoWyxunEAztZpFFi5uVIa0+0MVj1fZlVnkfunb6ZAImnKLw3L/KY
+
+  BTjx8PsoZIbKnZSvd8CpHwRsKgM4hZBREw3sjjEaTWnx97YnMxRJ//a0MO3C8ZfP
+
+  PAAGlNPOuviS6jM/WQLtVuNLw1jFcIV2JSKC+lBohYPtNqKHi3SODP9LON14kl+d
+
+  QEvN0jjTb0MJnUVC8TAY5y7BBXY76N8XKmkcuogEyzq7nUMr/hPr3LEJaJ/F5hvt
+
+  aFrxVvILRXEV+ZxJHX8eTbkVtsVNdMcU6ztiU2cYv5zJV2hSYl+EsWDNgnFkohh0
+
+  SYO3CBsCgYEAwdda9FNGfwlyaA/zmFSYYTNJ03HQE+7Ri/Vi8iJ+gTdOBMQgjwGP
+
+  R/8pHktDk9mQmAr9DF3KxXDUcerL0bA4Xz/dKpYqwcj12jHXEtyJp45aszxr39wf
+
+  6SGvM2bTh/ekakrrmvwDarml4sci5WiR+EGf8b9hWBzt33gKwTPiZl8CgYEAxCvt
+
+  0Cwgs3chsGgN0L1/Gyqc0Iaoeokn338EWoWcTNFfEYPtxjRIAU7wAuX5s/d1pKOX
+
+  y0dLKFZNOVG4+t2yA6Q8hX/b9p4zXJK2Vz07Zn1JjwetF24k3+vRNs2tDgfW3peO
+
+  9822gsRluREE3t2RnQKdJWowK57cjXW90tpWV9cCgYEArk4tJ89KcSnZiuHtNmm7
+
+  rIwmMtEBPytdmvFJzFpgT2mf6oFCldXdNeyo2OjtF6Jod5BKBDjDAdB3+Qgdx60i
+
+  w+P1yTnHsQI4scBnmjpePiGwRcRrbJ3QxB7aIOqyBG4Xls1QF8nOeMX/+XEAXDIw
+
+  MIEyhnyF2GoLLQwQ/7LcPxkCgYEAgrhfHSP6mnxdJ6b+5cUQaPLpUg8ZP6YbutNx
+
+  /DwiXhH6jrph/HykKrMGPngu/5x7eT1GDkAwte1kQjjR0eFfGQwdBDyiP+FFin99
+
+  H/7+kRoVpUjRL9bGnawPWryNf9b7eJJ3w2sCHntu6XaMz1HIEV9HhkIPXVHb2CvI
+
+  VTQG6zsCgYEAgEgaHBiRiF+fba/6BYbxKzghjJoOXzvNHTdtWZAAMvEN073KJgIx
+
+  V+C1BhbvkBaxvpI/v4mnqgGkgzUMHlEgG2lJo6Kso526spyEjnnYQoRSP6qQxnIY
+
+  rtVUZXd+N1R1rz5Bz/c+x6unjxUwQKEtBp5x+6d+JyrJzGTU0fp3hFE=
+
+  -----END RSA PRIVATE KEY-----'
+LANGUAGE_CODE: en
+LMS_HOST: local.openedx.io
+MEILISEARCH_API_KEY: 26db6204e8c1ea87ff342a6bc3e80e317cf65e4145874d638c632738f909c8e9
+MEILISEARCH_API_KEY_UID: 28dda70f-e195-4ed5-8b14-c2bf9edc78ad
+MEILISEARCH_MASTER_KEY: Nq5DydxmhD6ko96wDIyVngp8
+MFE_FAVICON_URL: http://local.openedx.io/static/images/favicon.ico
+MFE_LOGO_URL: http://local.openedx.io/static/images/logo.png
+MYSQL_ROOT_PASSWORD: gdRlntCn
+OPENEDX_MYSQL_PASSWORD: LdHIUMNq
+OPENEDX_SECRET_KEY: psozsISPw3ZII0J0I1e6vA2e
+PLATFORM_NAME: LEARNPA
+PLUGINS:
+- indigo
+- mfe
+PLUGIN_INDEXES:
+- https://overhang.io/tutor/main
+- https://overhang.io/tutor/contrib
+SESSION_COOKIE_DOMAIN: .local.openedx.io
