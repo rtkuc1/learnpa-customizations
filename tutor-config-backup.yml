@@ -63,14 +63,18 @@ LMS_HOST: local.openedx.io
 MEILISEARCH_API_KEY: 26db6204e8c1ea87ff342a6bc3e80e317cf65e4145874d638c632738f909c8e9
 MEILISEARCH_API_KEY_UID: 28dda70f-e195-4ed5-8b14-c2bf9edc78ad
 MEILISEARCH_MASTER_KEY: Nq5DydxmhD6ko96wDIyVngp8
-MFE_FAVICON_URL: http://local.openedx.io/static/images/favicon.ico
-MFE_LOGO_URL: http://local.openedx.io/static/images/logo.png
+MFE_FAVICON_URL: http://local.openedx.io/static/indigo/images/favicon.ico
+MFE_INDIGO_BRAND_PACKAGE: ''
+MFE_LOGO_URL: http://local.openedx.io/static/indigo/images/logo.png
+MOUNTS:
+- mfe:/tmp/package:/openedx/brand-openedx
 MYSQL_ROOT_PASSWORD: gdRlntCn
 OPENEDX_MYSQL_PASSWORD: LdHIUMNq
 OPENEDX_SECRET_KEY: psozsISPw3ZII0J0I1e6vA2e
-PLATFORM_NAME: LEARNPA
+PLATFORM_NAME: '4'
 PLUGINS:
-- indigo
+- custom_brand
+- learnpa
 - mfe
 PLUGIN_INDEXES:
 - https://overhang.io/tutor/main
