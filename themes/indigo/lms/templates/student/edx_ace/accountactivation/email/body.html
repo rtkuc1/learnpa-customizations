@@ -1,4 +1,4 @@
-{% raw %}{% extends 'ace_common/edx_ace/common/base_body.html' %}
+{% extends 'ace_common/edx_ace/common/base_body.html' %}
 
 {% load django_markup %}
 {% load i18n %}
@@ -19,7 +19,7 @@
 {% endif %}
     <tr>
         <td>
-            <h1 style="color: {% endraw %}{{ INDIGO_PRIMARY_COLOR }}{% raw %};">
+            <h1 style="color: #fd7e14;">
                 {% trans "Account activation" as header_msg %}{{ header_msg | force_escape }}
             </h1>
             <p style="color: rgba(0,0,0,.75);">
@@ -68,4 +68,4 @@
         </td>
     </tr>
 </table>
-{% endblock %}{% endraw %}
+{% endblock %}
